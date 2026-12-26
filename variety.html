@@ -63,6 +63,33 @@ h2.section-title { color: var(--navy); margin: 50px 0 20px; font-size: 30px; tex
   width: auto;
 }
 
+.discontinued {
+  position: relative;
+  flex: 1 1 220px;
+  max-width: 100%;
+}
+.image-row .discontinued img {
+  width: 100%;
+  filter: grayscale(100%);
+}
+.discontinued-label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-12deg);
+  color: #e00000;
+  font-weight: bold;
+  font-size: clamp(28px, 8vw, 72px);
+  letter-spacing: 0.1em;
+  line-height: 1;
+  padding: 0.15em 0.4em;
+  border: 0.08em solid #e00000;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.85);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
 .info-box {
   border: 3px solid #a9c6ec;
   box-shadow: 8px 8px 0 rgba(36,60,100,0.25);
@@ -160,7 +187,10 @@ footer.site-footer p { font-size: 13px; color: var(--navy); margin: 0; }
   <div class="info-box">
   <p style="text-align:center; font-weight:bold; color:var(--navy);">営利用品種のお求めは全国の種苗専門店にて</p>
   <div class="image-row">
-  <img src="images/a40240_715c87776a294e769184634e5c06a50f.png" alt="FT" loading="lazy">
+  <div class="discontinued">
+    <img src="images/a40240_715c87776a294e769184634e5c06a50f.png" alt="フルーツタワー（種子廃番）" loading="lazy">
+    <span class="discontinued-label">種子廃番</span>
+  </div>
   <img src="images/a40240_9d83c3cac5984d4e9c4570584132f6f0.png" alt="品種紹介" loading="lazy">
   <img src="images/a40240_8d01a3b6059541e195b6747700544ebd.png" alt="品種紹介" loading="lazy">
   <img src="images/a40240_f867f00a0cd34d0ba77786b4ae2fb73b.avif" alt="品種紹介" loading="lazy">
